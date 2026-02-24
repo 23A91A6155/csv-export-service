@@ -1,0 +1,4 @@
+# Ignore generated export files
+app/exports/
+*.csv
+download
